@@ -12,7 +12,7 @@ public:
             default: return 0;
         }
     }
-    // If a smaller value appears before a larger value, subtract it. Otherwise, add it
+    // If a smaller value appears before a larger value, subtract it Otherwise, add it
     int romanToInt(string s) {
         int total=0;
         int n = s.size();
