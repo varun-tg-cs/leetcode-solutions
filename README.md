@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2264-largest-3-same-digit-number-in-string) |
+| [2301-match-substring-after-replacement](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2315-count-asterisks](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2315-count-asterisks) |
 | [2418-sort-the-people](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2418-sort-the-people) |
 | [2678-number-of-senior-citizens](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2678-number-of-senior-citizens) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2326-spiral-matrix-iv](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2326-spiral-matrix-iv) |
 | [2367-number-of-arithmetic-triplets](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2418-sort-the-people) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2367-number-of-arithmetic-triplets](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2418-sort-the-people) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2475-number-of-unequal-triplets-in-array) |
@@ -485,4 +488,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/varun-tg-cs/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
